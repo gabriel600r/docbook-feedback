@@ -1,5 +1,12 @@
 # Novidades do DoctorBook
 
+## 0.17.0 — novembro 2026
+**Quem te deve e quanto**
+
+- Ao concluir cada consulta, marque se pagou uma parte ou se ficou devendo tudo.
+- Receba depois, tudo ou em partes, e lembre do saldo pelo WhatsApp com uma mensagem que você pode editar.
+- Em Pacientes, o filtro «Devem» mostra quem te deve e quanto; em Métricas, o total.
+
 ## 0.16.1 — novembro 2026
 - Correções menores.
 
