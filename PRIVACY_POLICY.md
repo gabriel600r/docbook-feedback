@@ -1,6 +1,6 @@
 # Privacy Policy — DoctorBook
 
-**Last updated:** October 3, 2026
+**Last updated:** December 1, 2026
 
 **Developer:** Gabriel Egea — EgeaINC
 
@@ -45,6 +45,18 @@ In DoctorBook we have blocked sensitive ad categories in AdMob, such as medicine
 - In the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent before showing personalized ads, and you can change your choice at any time in Settings → Ad privacy.
 - Subscribing to DoctorBook PRO removes all ads.
 
+## Ideas and Problems You Send Me
+
+If you use More › “Send an idea or a problem”, or the “What's missing?” card, the app sends to a server of mine at egeainc.com, over the internet and encrypted (HTTPS):
+- what you write in the message;
+- your WhatsApp or email, only if you add it (it is optional), so I can reply;
+- the app, the version, the language, whether you are PRO and whether it is an idea or a problem;
+- a random number the app creates the first time you send something, to count how many messages each phone sends and stop abuse. It is not your phone's identifier or your advertising ID.
+
+Nothing from your agenda or your patients is sent. The server does not keep your IP address. It reaches me as a Telegram notification on my phone. The server deletes it after 30 days; a copy stays in my system while it helps me improve the app. I do not sell it or share it with anyone. If you want me to delete it, ask me the same way or in an issue.
+
+If you choose to post it on GitHub, you post it on GitHub yourself: anyone can see it there and GitHub's rules apply.
+
 ## Voice Input
 
 When you dictate an appointment, the app uses your device's speech recognition service (on most phones, Google's). The audio is handled by that service; EgeaINC does not receive or store it. The app only uses the resulting text to fill in the appointment.
@@ -57,7 +69,7 @@ When you dictate an appointment, the app uses your device's speech recognition s
 | **Microphone** | Optional. For voice appointment input |
 | **Notifications and alarms** | Optional. For appointment reminders |
 | **Biometric** | Optional. To lock the app with fingerprint or face recognition |
-| **Internet** | For purchases through Google Play and, in the free version, for loading ads |
+| **Internet** | For purchases through Google Play, to send me ideas or problems and, in the free version, for loading ads |
 | **Advertising ID** | Used by Google AdMob to show ads in the free version |
 
 The optional permissions are requested only when you use the related feature, and the app works without them.
@@ -72,7 +84,7 @@ DoctorBook can open WhatsApp with a pre-filled message, for example an appointme
 
 ## Data Sharing
 
-We do not share your agenda data with anyone. The only data that leaves your device is what Google AdMob collects to show ads in the free version (see Advertising) and what Google Play needs to process a purchase.
+We do not share your agenda data with anyone. The only data that leaves your device is what Google AdMob collects to show ads in the free version (see Advertising), what Google Play needs to process a purchase and what you send me from “Send an idea or a problem” (see above).
 
 ## Backup and Restore
 
@@ -92,7 +104,7 @@ We may update this privacy policy from time to time. Changes will be posted on t
 
 ## Contact
 
-If you have questions about this privacy policy, please open an issue at:
+If you have questions about this privacy policy, write to me from More › “Send an idea or a problem” or open an issue at:
 https://github.com/gabriel600r/docbook-feedback/issues
 
 Or contact the developer:
@@ -106,7 +118,7 @@ Or contact the developer:
 
 # Política de privacidad — DoctorBook
 
-**Última actualización:** 3 de octubre de 2026
+**Última actualización:** 1 de diciembre de 2026
 
 **Desarrollador:** Gabriel Egea — EgeaINC
 
@@ -151,6 +163,18 @@ En DoctorBook bloqueamos en AdMob las categorías de anuncios sensibles, como me
 - En el Espacio Económico Europeo, el Reino Unido y Suiza, la app pide tu consentimiento antes de mostrar anuncios personalizados, y podés cambiar tu elección cuando quieras en Ajustes → Privacidad de anuncios.
 - Suscribirte a DoctorBook PRO saca toda la publicidad.
 
+## Ideas y problemas que me mandás
+
+Si usás Más › «Enviar una idea o un problema», o la tarjeta «¿Qué le falta?», la app me manda por internet, cifrado (HTTPS), a un servidor mío en egeainc.com:
+- lo que escribís en el mensaje;
+- tu WhatsApp o tu mail, sólo si lo ponés (es opcional), para poder responderte;
+- la app, la versión, el idioma, si sos PRO y si es una idea o un problema;
+- un número al azar que la app crea la primera vez que mandás algo, para contar cuántos mensajes manda cada teléfono y frenar abusos. No es el identificador de tu teléfono ni el de publicidad.
+
+No va nada de tu agenda ni de tus pacientes. El servidor no guarda tu dirección IP. Me llega como un aviso de Telegram a mi teléfono. En el servidor se borra a los 30 días; una copia queda en mi sistema mientras me sirva para mejorar la app. No lo vendo ni lo comparto con nadie. Si querés que lo borre, pedímelo por el mismo lugar o en un issue.
+
+Si elegís publicarlo en GitHub, lo publicás vos en GitHub: ahí lo ve cualquiera y rigen las reglas de GitHub.
+
 ## Carga por voz
 
 Cuando dictás un turno, la app usa el servicio de reconocimiento de voz de tu teléfono (en la mayoría de los equipos, el de Google). El audio lo procesa ese servicio; EgeaINC no lo recibe ni lo guarda. La app sólo usa el texto resultante para completar el turno.
@@ -163,7 +187,7 @@ Cuando dictás un turno, la app usa el servicio de reconocimiento de voz de tu t
 | **Micrófono** | Opcional. Para cargar turnos por voz |
 | **Notificaciones y alarmas** | Opcional. Para los recordatorios de turnos |
 | **Biometría** | Opcional. Para bloquear la app con huella o rostro |
-| **Internet** | Para las compras por Google Play y, en la versión gratis, para cargar los anuncios |
+| **Internet** | Para las compras por Google Play, para mandarme ideas o problemas y, en la versión gratis, para cargar los anuncios |
 | **Identificador de publicidad** | Lo usa Google AdMob para mostrar anuncios en la versión gratis |
 
 Los permisos opcionales se piden sólo cuando usás la función, y la app funciona sin ellos.
@@ -178,7 +202,7 @@ DoctorBook puede abrir WhatsApp con un mensaje ya armado, por ejemplo un recorda
 
 ## Compartir datos
 
-No compartimos los datos de tu agenda con nadie. Lo único que sale del teléfono es lo que recopila Google AdMob para mostrar anuncios en la versión gratis (ver Publicidad) y lo que Google Play necesita para procesar una compra.
+No compartimos los datos de tu agenda con nadie. Lo único que sale del teléfono es lo que recopila Google AdMob para mostrar anuncios en la versión gratis (ver Publicidad), lo que Google Play necesita para procesar una compra y lo que vos me mandes desde «Enviar una idea o un problema» (ver más arriba).
 
 ## Copia de seguridad
 
@@ -198,5 +222,5 @@ Podemos actualizar esta política. Los cambios se publican en esta página con l
 
 ## Contacto
 
-Si tenés preguntas, abrí un issue en:
+Si tenés preguntas, escribime desde Más › «Enviar una idea o un problema» o abrí un issue en:
 https://github.com/gabriel600r/docbook-feedback/issues
