@@ -1,5 +1,10 @@
 # Novità di DoctorBook
 
+## 0.18.0 — dicembre 2026
+**Mandami le tue idee**
+
+- In Altro, «Invia un'idea o un problema»: dimmi cosa manca o cosa non va e mi arriva direttamente, senza registrarti.
+
 ## 0.17.0 — novembre 2026
 **Chi ti deve e quanto**
 

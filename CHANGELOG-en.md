@@ -1,5 +1,10 @@
 # What's new in DoctorBook
 
+## 0.18.0 — December 2026
+**Send me your ideas**
+
+- In More, “Send an idea or a problem”: tell me what's missing or what isn't working and it reaches me directly, no sign-up.
+
 ## 0.17.0 — November 2026
 **Who owes you, and how much**
 
