@@ -1,5 +1,14 @@
 # What's new in DoctorBook
 
+## 0.19.0 — December 2026
+**Prepaid sessions**
+
+- With PRO, in More › Sessions you set up the sessions: which services they cover, how many and until when.
+- You sell them from the patient's page, in full or in parts: what's left to pay shows in “Owe”.
+- When booking, what their sessions cover isn't charged, and the agenda shows how many are used: “3 of 10”.
+- If they let you know they're not coming, you decide whether to let it go or count it.
+- New in More › Loyalty card: turn it on and completing each appointment opens WhatsApp with the patient's card ready to send.
+
 ## 0.18.0 — December 2026
 **Send me your ideas**
 

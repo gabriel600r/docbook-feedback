@@ -1,5 +1,14 @@
 # Novità di DoctorBook
 
+## 0.19.0 — dicembre 2026
+**Sedute pagate in anticipo**
+
+- Con PRO, in Altro › Sedute crei le sedute: quali servizi coprono, quante sono e fino a quando valgono.
+- Le vendi dalla scheda del paziente, intere o a rate: quello che resta da pagare è in «Devono».
+- Prenotando, ciò che coprono le sedute non si paga, e l'agenda ti dice quante ne ha usate: «3 di 10».
+- Se avvisa che non viene, decidi tu se perdonare l'assenza o contarla.
+- Novità in Altro › Carta fedeltà: se lo attivi, quando completi ogni visita WhatsApp si apre con la carta del paziente pronta da inviare.
+
 ## 0.18.0 — dicembre 2026
 **Mandami le tue idee**
 

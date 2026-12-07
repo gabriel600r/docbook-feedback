@@ -1,5 +1,14 @@
 # Novedades de DoctorBook
 
+## 0.19.0 — diciembre 2026
+**Sesiones pagadas por adelantado**
+
+- Con PRO, en Más › Sesiones armás las sesiones: qué servicios cubren, cuántas son y hasta cuándo valen.
+- Las vendés desde la ficha del paciente, enteras o en partes: lo que falta pagar queda en «Deben».
+- Al agendar, lo que cubren sus sesiones no se cobra, y la agenda te dice cuántas lleva: «3 de 10».
+- Si avisa que no viene, decidís vos si le perdonás la falta o se la contás.
+- Nuevo en Más › Tarjeta de fidelidad: si lo prendés, al completar cada turno se abre WhatsApp con la tarjeta del paciente lista para enviar.
+
 ## 0.18.0 — diciembre 2026
 **Mandame tus ideas**
 
