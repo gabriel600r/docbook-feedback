@@ -1,5 +1,13 @@
 # What's new in DoctorBook
 
+## 0.20.0 — December 2026
+**The month in detail**
+
+- In the month calendar, “Detail” shows what each day has and, below, the list of the day you pick. Drag the line in the middle to see the names.
+- In the month, each appointment has its service's color: you pick it in Services.
+- New in More › WhatsApp messages: turn it on and WhatsApp opens with the confirmation when you create each appointment, and with the thanks for coming when it is done.
+- In More › Booking link you can change the message or leave it out: without one, the link is shorter.
+
 ## 0.19.0 — December 2026
 **Prepaid sessions**
 

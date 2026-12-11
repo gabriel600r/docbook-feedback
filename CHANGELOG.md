@@ -1,5 +1,13 @@
 # Novedades de DoctorBook
 
+## 0.20.0 — diciembre 2026
+**El mes en detalle**
+
+- En el calendario del mes, «Detalle» muestra lo que tiene cada día y, abajo, la lista del día que elijas. Arrastrá la línea del medio para ver los nombres.
+- En el mes, cada turno lleva el color de su servicio: lo elegís en Servicios.
+- Nuevo en Más › Mensajes de WhatsApp: si lo prendés, al crear cada turno se abre WhatsApp con la confirmación, y al terminar, con el gracias por venir.
+- En Más › Enlace de turnos podés cambiar el mensaje o sacarlo: sin mensaje, el enlace queda más corto.
+
 ## 0.19.0 — diciembre 2026
 **Sesiones pagadas por adelantado**
 

@@ -1,5 +1,13 @@
 # Novità di DoctorBook
 
+## 0.20.0 — dicembre 2026
+**Il mese nel dettaglio**
+
+- Nel calendario del mese, «Dettaglio» mostra cosa c'è ogni giorno e, sotto, l'elenco del giorno che scegli. Trascina la linea in mezzo per vedere i nomi.
+- Nel mese, ogni visita ha il colore del suo servizio: lo scegli in Servizi.
+- Novità in Altro › Messaggi WhatsApp: se lo attivi, WhatsApp si apre con la conferma quando crei ogni visita e con il grazie per essere venuto alla fine.
+- In Altro › Link per prenotare puoi cambiare il messaggio o toglierlo: senza messaggio il link è più corto.
+
 ## 0.19.0 — dicembre 2026
 **Sedute pagate in anticipo**
 

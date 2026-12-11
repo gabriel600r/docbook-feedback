@@ -1,5 +1,13 @@
 # Novidades do DoctorBook
 
+## 0.20.0 — dezembro 2026
+**O mês em detalhe**
+
+- No calendário do mês, «Detalhe» mostra o que tem cada dia e, embaixo, a lista do dia que você escolher. Arraste a linha do meio para ver os nomes.
+- No mês, cada consulta aparece com a cor do seu serviço: você escolhe em Serviços.
+- Novo em Mais › Mensagens do WhatsApp: se ativar, ao criar cada consulta o WhatsApp abre com a confirmação e, ao terminar, com o obrigado por vir.
+- Em Mais › Link para agendar você pode mudar a mensagem ou tirá-la: sem mensagem, o link fica mais curto.
+
 ## 0.19.0 — dezembro 2026
 **Sessões pagas adiantado**
 
