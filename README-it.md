@@ -53,7 +53,7 @@ Grafici di fatturato, visite più frequenti, migliori pazienti e confronto con p
 
 ## 🔒 I DATI DEI TUOI PAZIENTI NEL TUO TELEFONO
 
-Restano solo nel telefono, senza server esterni né registrazione. Non vengono mai condivisi con nessuno.
+Restano solo nel telefono, senza registrazione, e non vengono mai condivisi con nessuno. Se attivi le prenotazioni online, vengono pubblicati solo i tuoi servizi e i tuoi orari liberi.
 DoctorBook NON è un sistema di cartelle cliniche elettroniche — è uno strumento di gestione appuntamenti.
 
 ## 🇮🇹 DISPONIBILE IN ITALIANO

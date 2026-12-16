@@ -53,7 +53,7 @@ Gráficos de ingresos, consultas más frecuentes, mejores pacientes y comparativ
 
 ## 🔒 LOS DATOS DE TUS PACIENTES, EN TU TELÉFONO
 
-Se guardan sólo en tu teléfono, sin servidores externos ni registro. Nunca se comparten con nadie.
+Se guardan sólo en tu teléfono, sin registro, y nunca se comparten con nadie. Si activás las reservas online, se publican sólo tus servicios y tus horarios libres.
 DoctorBook NO es un sistema de historias clínicas — es una herramienta de gestión de turnos.
 
 - Gratis, con publicidad: turnos ilimitados, hasta 50 pacientes, 15 servicios y 3 profesionales

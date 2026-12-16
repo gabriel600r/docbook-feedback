@@ -1,6 +1,6 @@
 # Privacy Policy — DoctorBook
 
-**Last updated:** December 7, 2026
+**Last updated:** December 16, 2026
 
 **Developer:** Gabriel Egea — EgeaINC
 
@@ -17,11 +17,32 @@ DoctorBook is an appointment book for healthcare professionals. This policy expl
 - Professionals (name and color)
 - App settings and preferences
 
-This data never leaves your device unless you export or share it yourself, and it is deleted when you uninstall the app.
+This data never leaves your device unless you export or share it yourself, and it is deleted when you uninstall the app. The only exception is what online bookings need, if you turn them on (see Online Bookings).
 
 ## Important Medical Disclaimer
 
 DoctorBook is an appointment scheduling tool only. It is NOT a medical records system (EMR/EHR) and should not be used to store diagnoses, treatment plans or other sensitive health information. It is not designed to comply with HIPAA or similar healthcare data regulations.
+
+## Online Bookings (optional, with PRO)
+
+If you turn on More › Online bookings, DoctorBook publishes a page on egeainc.app where your patients can book by themselves. It is optional, and you can turn it off at any time.
+
+**What your phone publishes on the server:**
+- your business name and, if you entered them, your WhatsApp number, your country and your logo;
+- the services you choose to offer (name, length and, if you want, the price) and the names of the professionals;
+- the free times of the coming days. **Your appointments and your patients' data are not published**;
+- if you choose «Only my patients», a coded copy of each personal link, never the link or the name;
+- the sound chosen for the notice and an identifier of your phone for notifications, so it can be told of each booking.
+
+**What a patient sends when booking:** their name and WhatsApp number, the service, the professional, the day and the time. The server keeps it until your phone receives it, and deletes it then; if your phone does not receive it, it is deleted two days after the day of the appointment. To stop abuse, the page checks that the booking is not made by a bot, and a piece of data about the connection is kept for a short time, to limit repeated requests.
+
+**The notice to your phone** goes through a notification service, and carries what you see in it: the name, the service, the day and time, the professional and the WhatsApp number of whoever booked. That way you hear of it even with the app closed.
+
+**Each booking's code** lets whoever booked see or cancel it from their link. The server keeps only a coded copy of the code, with the service, the professional, the day, the time and whether it is confirmed or cancelled (no name or WhatsApp number) and, if whoever cancels writes one, the reason, which also comes in the notice; all of it until two days after the appointment. If you move or cancel that appointment in the app, the server is updated or deletes it.
+
+**Blocks:** if you block someone, the server keeps a coded copy of their WhatsApp number, for your business only.
+
+The server belongs to EgeaINC. This data is used only for bookings: I do not sell it or share it. If you turn online bookings off, the server deletes your page, the pending bookings and everything above; if you do not use it for 60 days, it is deleted on its own.
 
 ## Advertising
 
@@ -67,9 +88,9 @@ When you dictate an appointment, the app uses your device's speech recognition s
 |---|---|
 | **Contacts** | Optional. To import contacts from your phone's address book and, before opening WhatsApp, to check whether a patient's number has WhatsApp. They never leave your phone |
 | **Microphone** | Optional. For voice appointment input |
-| **Notifications and alarms** | Optional. For appointment reminders |
+| **Notifications and alarms** | Optional. For appointment reminders and, with online bookings, the notice of each new booking |
 | **Biometric** | Optional. To lock the app with fingerprint or face recognition |
-| **Internet** | For purchases through Google Play, to send me ideas or problems and, in the free version, for loading ads |
+| **Internet** | For purchases through Google Play, to send me ideas or problems, for online bookings and, in the free version, for loading ads |
 | **Advertising ID** | Used by Google AdMob to show ads in the free version |
 
 The optional permissions are requested only when you use the related feature, and the app works without them.
@@ -78,6 +99,9 @@ The optional permissions are requested only when you use the related feature, an
 
 ### Google Play Billing
 If you subscribe to DoctorBook PRO, the payment is processed by Google Play. We do not have access to your payment information. Google's privacy policy applies to these transactions: https://policies.google.com/privacy
+
+### Online bookings providers
+Only with online bookings: the providers we use to host the server, to check that a booking is not made by a bot and to carry each booking's notice to your phone. They process this data only for that (see Online Bookings).
 
 ### WhatsApp
 DoctorBook can open WhatsApp with a pre-filled message, for example an appointment reminder or a birthday greeting. This is done through Android's standard intent system: DoctorBook does not access your WhatsApp data or send messages automatically.
@@ -120,7 +144,7 @@ Or contact the developer:
 
 # Política de privacidad — DoctorBook
 
-**Última actualización:** 7 de diciembre de 2026
+**Última actualización:** 16 de diciembre de 2026
 
 **Desarrollador:** Gabriel Egea — EgeaINC
 
@@ -137,11 +161,32 @@ DoctorBook es una agenda de turnos para profesionales de la salud. Esta polític
 - Profesionales (nombre y color)
 - Configuración de la app
 
-Estos datos no salen de tu teléfono salvo que vos los exportes o compartas, y se borran al desinstalar la app.
+Estos datos no salen de tu teléfono salvo que vos los exportes o compartas, y se borran al desinstalar la app. La única excepción es lo que necesitan las reservas online, si las activás (ver Reservas online).
 
 ## Aviso médico importante
 
 DoctorBook es solamente una herramienta para organizar turnos. NO es un sistema de historias clínicas (HCE) y no debe usarse para guardar diagnósticos, tratamientos ni otra información sensible de salud.
+
+## Reservas online (opcional, con PRO)
+
+Si activás Más › Reservas online, DoctorBook publica en egeainc.app una página para que tus pacientes reserven solos. Es opcional y la podés apagar cuando quieras.
+
+**Lo que tu teléfono publica en el servidor:**
+- el nombre de tu negocio y, si los cargaste, tu WhatsApp, tu país y tu logo;
+- los servicios que elegís ofrecer (nombre, duración y, si querés, el precio) y los nombres de los profesionales;
+- los horarios libres de los próximos días. **No se publican tus turnos ni los datos de tus pacientes**;
+- si elegís «Sólo mis pacientes», una copia codificada de cada enlace personal, nunca el enlace ni el nombre;
+- el sonido elegido para el aviso y un identificador de tu teléfono para los avisos, para poder avisarte de cada reserva.
+
+**Lo que manda un paciente al reservar:** su nombre y su WhatsApp, el servicio, el profesional, el día y la hora. El servidor lo guarda hasta que tu teléfono lo recibe, y en ese momento lo borra; si tu teléfono no lo recibe, lo borra dos días después del día del turno. Para frenar abusos, la página comprueba que no reserva un robot, y se guarda por poco tiempo un dato de la conexión, para limitar los pedidos repetidos.
+
+**El aviso a tu teléfono** pasa por un servicio de avisos, y lleva lo mismo que ves en él: el nombre, el servicio, el día y la hora, el profesional y el WhatsApp de quien reservó. Así te enterás aunque la app esté cerrada.
+
+**El código de cada reserva** sirve para que quien reservó la vea o la cancele desde su enlace. El servidor guarda sólo una copia codificada del código, con el servicio, el profesional, el día, la hora y si está confirmada o cancelada (sin el nombre ni el WhatsApp) y, si quien cancela escribe uno, el motivo, que también llega en el aviso; todo hasta dos días después del turno. Si movés o cancelás ese turno en la app, el servidor se actualiza o lo borra.
+
+**Bloqueos:** si bloqueás a alguien, el servidor guarda una copia codificada de su WhatsApp, sólo para tu negocio.
+
+El servidor es de EgeaINC. Estos datos se usan sólo para las reservas: no los vendo ni los comparto. Si apagás las reservas online, el servidor borra tu página, las reservas pendientes y todo lo anterior; si no la usás durante 60 días, se borra sola.
 
 ## Publicidad
 
@@ -187,9 +232,9 @@ Cuando dictás un turno, la app usa el servicio de reconocimiento de voz de tu t
 |---|---|
 | **Contactos** | Opcional. Para importar contactos del teléfono y, antes de abrir WhatsApp, ver si el número del paciente tiene WhatsApp. No salen del teléfono |
 | **Micrófono** | Opcional. Para cargar turnos por voz |
-| **Notificaciones y alarmas** | Opcional. Para los recordatorios de turnos |
+| **Notificaciones y alarmas** | Opcional. Para los recordatorios de turnos y, con las reservas online, el aviso de cada reserva nueva |
 | **Biometría** | Opcional. Para bloquear la app con huella o rostro |
-| **Internet** | Para las compras por Google Play, para mandarme ideas o problemas y, en la versión gratis, para cargar los anuncios |
+| **Internet** | Para las compras por Google Play, para mandarme ideas o problemas, para las reservas online y, en la versión gratis, para cargar los anuncios |
 | **Identificador de publicidad** | Lo usa Google AdMob para mostrar anuncios en la versión gratis |
 
 Los permisos opcionales se piden sólo cuando usás la función, y la app funciona sin ellos.
@@ -198,6 +243,9 @@ Los permisos opcionales se piden sólo cuando usás la función, y la app funcio
 
 ### Google Play Billing
 Si te suscribís a DoctorBook PRO, el pago lo procesa Google Play. No tenemos acceso a tu información de pago.
+
+### Proveedores de las reservas online
+Sólo con las reservas online: los proveedores que usamos para alojar el servidor, comprobar que una reserva no la hace un robot y llevar a tu teléfono el aviso de cada reserva. Procesan estos datos sólo para eso (ver Reservas online).
 
 ### WhatsApp
 DoctorBook puede abrir WhatsApp con un mensaje ya armado, por ejemplo un recordatorio de turno o un saludo de cumpleaños. No accedemos a tus datos de WhatsApp ni enviamos mensajes automáticamente.

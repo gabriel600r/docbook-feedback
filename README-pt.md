@@ -53,7 +53,7 @@ Gráficos de faturamento, consultas mais frequentes, melhores pacientes e compar
 
 ## 🔒 OS DADOS DOS SEUS PACIENTES NO SEU TELEFONE
 
-Ficam só no seu telefone, sem servidores externos e sem cadastro. Nunca são compartilhados com ninguém.
+Ficam só no seu telefone, sem cadastro, e nunca são compartilhados com ninguém. Se você ativar as reservas online, só os seus serviços e os seus horários livres são publicados.
 DoctorBook NÃO é um sistema de prontuários — é uma ferramenta de gestão de consultas.
 
 - Grátis, com anúncios: consultas ilimitadas, até 50 pacientes, 15 serviços e 3 profissionais

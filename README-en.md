@@ -53,7 +53,7 @@ Revenue charts, most frequent visits, best patients and comparison with previous
 
 ## 🔒 YOUR PATIENTS' DATA ON YOUR PHONE
 
-It is stored only on your phone, with no external servers and no sign-up. It is never shared with anyone.
+It is stored only on your phone, with no sign-up, and is never shared with anyone. If you turn on online booking, only your services and your free times are published.
 DoctorBook is NOT an electronic health records system — it's an appointment management tool.
 
 - Free, with ads: unlimited appointments, up to 50 patients, 15 services and 3 professionals
