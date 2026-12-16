@@ -1,5 +1,16 @@
 # Novidades do DoctorBook
 
+## 0.21.0 — dezembro 2026
+**Seus pacientes agora agendam sozinhos** (PRO)
+
+- Sua página, com o seu logo: egeainc.app/seu-negocio. Compartilhe no WhatsApp, no Instagram ou com um QR no local.
+- Você fica sabendo na hora: Com um som próprio, mesmo com o app fechado.
+- Você confirma com um toque: E sua mensagem chega pelo WhatsApp. Quem você já conhece pode entrar direto.
+- Se não puderem vir, cancelam sozinhos: Pelo próprio link, e o horário fica livre de novo.
+- Horários livres ao agendar: Toque em um e pronto; e se precisar, um encaixe em cima de outra consulta.
+- Mais pelo computador: Remarque com os horários livres e avise pelo WhatsApp dali mesmo.
+- A foto de cada paciente: Na ficha.
+
 ## 0.20.0 — dezembro 2026
 **O mês em detalhe**
 

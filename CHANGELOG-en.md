@@ -1,5 +1,16 @@
 # What's new in DoctorBook
 
+## 0.21.0 — December 2026
+**Your patients now book on their own** (PRO)
+
+- Your page, with your logo: egeainc.app/your-business. Share it on WhatsApp, Instagram or with a QR code at your place.
+- You hear about it instantly: With a sound of its own, even with the app closed.
+- Confirm with one tap: And your WhatsApp reaches them. Those you already know can go straight in.
+- If they can’t come, they cancel on their own: From their link, and the time is free again.
+- Free times when booking: Tap one and you're done; and if needed, a squeeze-in on top of another appointment.
+- More from the computer: Reschedule with the free times and send the WhatsApp from there.
+- A photo of each patient: On their profile.
+
 ## 0.20.0 — December 2026
 **The month in detail**
 

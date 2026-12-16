@@ -1,5 +1,16 @@
 # Novedades de DoctorBook
 
+## 0.21.0 — diciembre 2026
+**Tus pacientes ahora piden turno solos** (PRO)
+
+- Tu página, con tu logo: egeainc.app/tu-negocio. Compartila por WhatsApp, Instagram o con un QR en el local.
+- Te enterás al instante: Con un sonido propio, aunque la app esté cerrada.
+- Confirmás con un toque: Y le llega tu WhatsApp. Con los que ya conocés, pueden entrar solos.
+- Si no pueden venir, cancelan solos: Desde su enlace, y el horario vuelve a quedar libre.
+- Horarios libres al agendar: Tocás uno y listo; y si hace falta, un sobreturno encima de otro turno.
+- Más desde la compu: Reprogramás con los horarios libres y avisás por WhatsApp desde ahí.
+- La foto de cada paciente: En su ficha.
+
 ## 0.20.0 — diciembre 2026
 **El mes en detalle**
 

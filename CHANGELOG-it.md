@@ -1,5 +1,16 @@
 # Novità di DoctorBook
 
+## 0.21.0 — dicembre 2026
+**I tuoi pazienti ora prenotano da soli** (PRO)
+
+- La tua pagina, con il tuo logo: egeainc.app/tua-attivita. Condividila su WhatsApp, su Instagram o con un QR nel locale.
+- Lo sai subito: Con un suono tutto suo, anche con l’app chiusa.
+- Confermi con un tocco: E arriva il tuo WhatsApp. Chi conosci già può entrare da solo.
+- Se non possono venire, disdicono da soli: Dal loro link, e l’orario torna libero.
+- Orari liberi quando prenoti: Ne tocchi uno ed è fatta; e se serve, un extra in sovrapposizione a un'altra visita.
+- Di più dal computer: Riprogrammi scegliendo tra gli orari liberi e avvisi su WhatsApp da lì.
+- La foto di ogni paziente: Nella sua scheda.
+
 ## 0.20.0 — dicembre 2026
 **Il mese nel dettaglio**
 
