@@ -51,6 +51,22 @@ Storico visite, note interne e classificazione per tipo di paziente. Importa con
 
 Grafici di fatturato, visite più frequenti, migliori pazienti e confronto con periodi precedenti. Filtra per settimana, mese, trimestre o anno.
 
+## 🩺 FATTA PER LA TUA AREA
+
+Scegli la tua area (odontoiatria, psicologia, fisioterapia, nutrizione, medicina generale) e l'app si adatta: i suoi servizi e le sue parole, come «seduta».
+
+## 📝 NOTE CLINICHE, ESAMI E PREVENTIVI
+
+Note con la data, con allergie, farmaci e anamnesi sempre in alto; foto o PDF di radiografie, esami e ricette nella scheda; la copertura di ogni paziente; preventivi con i tuoi servizi e indicazioni dopo ogni visita, su WhatsApp. Tutto resta solo sul tuo telefono.
+
+## 💵 CASSA
+
+Quello che è entrato, quello che hai speso e quello che è rimasto, per settimana, mese o anno. Annota le spese (affitto, forniture, bollette), guarda i movimenti e, con PRO, chiudi la cassa del giorno e calcola la provvigione di ogni medico.
+
+## 📦 MAGAZZINO
+
+Le tue forniture e i tuoi prodotti, quanti ce ne sono e un avviso sul telefono quando qualcosa sta finendo. Con PRO, ogni servizio scala da solo quello che consuma.
+
 ## 🔒 I DATI DEI TUOI PAZIENTI NEL TUO TELEFONO
 
 Restano solo nel telefono, senza registrazione, e non vengono mai condivisi con nessuno. Se attivi le prenotazioni online, vengono pubblicati solo i tuoi servizi e i tuoi orari liberi.
