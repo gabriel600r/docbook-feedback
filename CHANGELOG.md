@@ -1,5 +1,18 @@
 # Novedades de DoctorBook
 
+## 0.22.0 — diciembre 2026
+**Notas clínicas, Estudios y Presupuestos**
+
+- Profesión: elegí la tuya y la app se adapta, con sus servicios y sus palabras. En Más › Profesión.
+- Notas clínicas: con fecha, y alergias, medicación y antecedentes siempre arriba.
+- Estudios: fotos o PDF de radiografías y recetas, en la ficha.
+- Cobertura: obra social o prepaga y número de afiliado, en la ficha.
+- Presupuestos con tus servicios, e Indicaciones después de cada turno: todo por WhatsApp.
+- Caja: lo que entró, lo que gastaste y lo que te quedó, por semana, mes o año. En Más › Caja.
+- Stock: tus insumos y productos, con un aviso en el teléfono cuando algo se está acabando. En Más › Stock.
+- Horarios libres cada 15, 20, 30, 40, 45 o 60 minutos, del local o de cada médico, y también justo al terminar cada turno.
+- Usar en la computadora: la agenda por horas, y las reservas online para confirmar o rechazar desde ahí (PRO).
+
 ## 0.21.0 — diciembre 2026
 **Tus pacientes ahora piden turno solos** (PRO)
 
