@@ -1,5 +1,18 @@
 # What's new in DoctorBook
 
+## 0.22.0 — December 2026
+**Clinical notes, Studies and Estimates**
+
+- Profession: pick yours and the app adapts, with its services and its words. In More › Profession.
+- Clinical notes: dated, with allergies, medication and history always on top.
+- Studies: photos or PDFs of X-rays and prescriptions, on the profile.
+- Coverage: health insurance and member number, on the profile.
+- Estimates built from your services, and Instructions after each appointment: all on WhatsApp.
+- Cash: what came in, what you spent and what was left, by week, month or year. In More › Cash.
+- Stock: your supplies and products, with a notice on your phone when something is running out. In More › Stock.
+- Free times every 15, 20, 30, 40, 45 or 60 minutes, for the business or each doctor, and also right when each appointment ends.
+- Use on your computer: the agenda by the hour, and online bookings to confirm or decline from there (PRO).
+
 ## 0.21.0 — December 2026
 **Your patients now book on their own** (PRO)
 
