@@ -51,6 +51,22 @@ Histórico de visitas, anotações internas e classificação por tipo de pacien
 
 Gráficos de faturamento, consultas mais frequentes, melhores pacientes e comparativo com períodos anteriores. Filtre por semana, mês, trimestre ou ano.
 
+## 🩺 FEITO PARA A SUA ÁREA
+
+Escolha a sua área (odontologia, psicologia, fisioterapia, nutrição, clínica geral) e o app se adapta: os serviços e as palavras, como «sessão».
+
+## 📝 NOTAS CLÍNICAS, EXAMES E ORÇAMENTOS
+
+Notas com data, com alergias, medicação e antecedentes sempre no topo; fotos ou PDF de raio-X, exames e receitas na ficha; o convênio de cada paciente; orçamentos com os seus serviços e orientações depois de cada consulta, pelo WhatsApp. Tudo fica só no seu celular.
+
+## 💵 CAIXA
+
+O que entrou, o que você gastou e o que sobrou, por semana, mês ou ano. Anote as despesas (aluguel, insumos, contas), veja as movimentações e, com o PRO, feche o caixa do dia e calcule a comissão de cada médico.
+
+## 📦 ESTOQUE
+
+Seus insumos e produtos, quanto tem de cada um e um aviso no celular quando algo estiver acabando. Com o PRO, cada serviço desconta sozinho o que gasta.
+
 ## 🔒 OS DADOS DOS SEUS PACIENTES NO SEU TELEFONE
 
 Ficam só no seu telefone, sem cadastro, e nunca são compartilhados com ninguém. Se você ativar as reservas online, só os seus serviços e os seus horários livres são publicados.
