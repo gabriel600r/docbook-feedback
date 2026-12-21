@@ -51,6 +51,22 @@ Visit history, internal notes and patient classification. Import contacts direct
 
 Revenue charts, most frequent visits, best patients and comparison with previous periods. Filter by week, month, quarter or year.
 
+## 🩺 MADE FOR YOUR FIELD
+
+Pick your field (dentistry, psychology, physiotherapy, nutrition, general medicine) and the app adapts: its services and its words, like «session».
+
+## 📝 CLINICAL NOTES, STUDIES AND ESTIMATES
+
+Dated notes, with allergies, medication and history always on top; photos or PDFs of X-rays, tests and prescriptions on the profile; each patient's coverage; estimates built from your services and instructions after each visit, on WhatsApp. Everything stays only on your phone.
+
+## 💵 CASH
+
+What came in, what you spent and what was left, by week, month or year. Note your expenses (rent, supplies, bills), see every movement and, with PRO, close the day's cash and work out each doctor's commission.
+
+## 📦 STOCK
+
+Your supplies and products, how many of each, and a notice on your phone when something is running out. With PRO, each service takes what it uses by itself.
+
 ## 🔒 YOUR PATIENTS' DATA ON YOUR PHONE
 
 It is stored only on your phone, with no sign-up, and is never shared with anyone. If you turn on online booking, only your services and your free times are published.
