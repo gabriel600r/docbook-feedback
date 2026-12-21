@@ -1,5 +1,18 @@
 # Novità di DoctorBook
 
+## 0.22.0 — dicembre 2026
+**Note cliniche, Esami e Preventivi**
+
+- Professione: scegli la tua e l'app si adatta, con i suoi servizi e le sue parole. In Altro › Professione.
+- Note cliniche: con la data, e allergie, farmaci e anamnesi sempre in alto.
+- Esami: foto o PDF di radiografie e ricette, nella scheda.
+- Copertura: assicurazione e numero di tessera, nella scheda.
+- Preventivi con i tuoi servizi, e Indicazioni dopo ogni visita: tutto su WhatsApp.
+- Cassa: quello che è entrato, quello che hai speso e quello che è rimasto, per settimana, mese o anno. In Altro › Cassa.
+- Magazzino: le tue forniture e i tuoi prodotti, con un avviso sul telefono quando qualcosa sta finendo. In Altro › Magazzino.
+- Orari liberi ogni 15, 20, 30, 40, 45 o 60 minuti, del locale o di ogni medico, e anche appena finisce ogni visita.
+- Usa dal computer: l'agenda per ore, e le prenotazioni online da confermare o rifiutare da lì (PRO).
+
 ## 0.21.0 — dicembre 2026
 **I tuoi pazienti ora prenotano da soli** (PRO)
 
